@@ -1,1 +1,1 @@
-![](img/deployment.jpg)
+![](https://github.com/gerritjvv/bigstreams/blob/master/img/deployment.jpg)
