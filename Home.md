@@ -1,1 +1,1 @@
-Bigdata import project used to import 6-7 TB of data a day into Hadoop
+![](img/deployment.jpg)
